@@ -1,6 +1,8 @@
 # Federated Learning with Post-Quantum Cryptography
 
-A federated learning implementation that uses **Dilithium** post-quantum digital signatures to secure model updates between clients and server.
+A federated learning implementation that uses **Dilithium** post-quantum digital signatures to secure model updates between clients and server. 
+
+Please use this paper if you need any further information: Q. B. Phan, H. Nguyen, P. D. Ngoc and T. T. Nguyen, "Enhancing Data Security in Federated Learning with Dilithium," 2025 IEEE International Conference on Consumer Electronics (ICCE), Las Vegas, NV, USA, 2025, pp. 1-6, doi: 10.1109/ICCE63647.2025.10929843.
 
 ## Overview
 
